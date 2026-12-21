@@ -401,6 +401,20 @@ async function deleteMember(id) {
 document.addEventListener('DOMContentLoaded', () => {
   setupSelects();
 
+  $('refresh-members').addEventListener('click', async () => {
+    const button = $('refresh-members');
+
+    button.disabled = true;
+    button.textContent = '↻ Обновление...';
+
+    try {
+      await loadMembers();
+    } finally {
+      button.disabled = false;
+      button.textContent = '↻ Обновить состав';
+    }
+  });
+
   document.querySelectorAll('[data-open-form]').forEach(b =>
     b.addEventListener('click', () => openModal(b.dataset.openForm))
   );
