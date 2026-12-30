@@ -4,7 +4,7 @@ const SUPABASE_URL =
   'https://aepzrnmngatmxizwbyst.supabase.co';
 
 const SUPABASE_ANON_KEY =
-  'ТВОЙ_SB_PUBLISHABLE_KEY';
+  'sb_publishable_eTueq3Fbc7pSAO_uRGRDaQ_bmWQvvUZ';
 
 const MANAGE_FUNCTION_URL =
   `${SUPABASE_URL}/functions/v1/manage-members`;
