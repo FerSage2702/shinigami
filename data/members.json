@@ -1,1 +1,162 @@
-[]
+[
+  {
+    "id": 2,
+    "name": "Ёринобу Гусато",
+    "division": "shinigami",
+    "position": "Хашира",
+    "rank": "Hashira",
+    "steam_id": "STEAM_0:0:456771524",
+    "created_at": "2026-10-15T19:22:54.572567Z",
+    "souls": 0
+  },
+  {
+    "id": 3,
+    "name": "Юки Гусато",
+    "division": "death",
+    "position": "Хашира",
+    "rank": "Hashira",
+    "steam_id": "STEAM_0:0:539836337",
+    "created_at": "2026-10-15T19:23:42.181909Z",
+    "souls": 0
+  },
+  {
+    "id": 4,
+    "name": "Мэдока Акаруй",
+    "division": "death",
+    "position": "Цугуко",
+    "rank": "Kinoe",
+    "steam_id": "STEAM_0:1:591061724",
+    "created_at": "2026-10-15T19:29:22.962797Z",
+    "souls": 0
+  },
+  {
+    "id": 6,
+    "name": "Каэдэ Кадзе",
+    "division": "death",
+    "position": "Истребитель",
+    "rank": "Kinoe",
+    "steam_id": "STEAM_0:0:602148157",
+    "created_at": "2026-10-15T19:37:24.350889Z",
+    "souls": 0
+  },
+  {
+    "id": 12,
+    "name": "Асао Сугавара",
+    "division": "shinigami",
+    "position": "Истребитель",
+    "rank": "Kinoto",
+    "steam_id": "STEAM_0:1:568242428",
+    "created_at": "2026-10-16T14:34:21.539611Z",
+    "souls": 0
+  },
+  {
+    "id": 15,
+    "name": "Judas Gusato",
+    "division": "shinigami",
+    "position": "Истребитель",
+    "rank": "Midzunoto",
+    "steam_id": "STEAM_0:1:445472823",
+    "created_at": "2026-10-18T09:41:32.481666Z",
+    "souls": 0
+  },
+  {
+    "id": 19,
+    "name": "Usami Fuyu",
+    "division": "shinigami",
+    "position": "Истребитель",
+    "rank": "Midzunoto",
+    "steam_id": "STEAM_0:0:102570968",
+    "created_at": "2026-10-20T14:04:34.909273Z",
+    "souls": 0
+  },
+  {
+    "id": 23,
+    "name": "Yasuo Harado",
+    "division": "shinigami",
+    "position": "Истребитель",
+    "rank": "Midzunoe",
+    "steam_id": "STEAM_0:0:191522950",
+    "created_at": "2026-11-14T15:16:09.674993Z",
+    "souls": 0
+  },
+  {
+    "id": 24,
+    "name": "Кацу Харада",
+    "division": "death",
+    "position": "Инструктор",
+    "rank": "Midzunoe",
+    "steam_id": "STEAM_0:1:107121728",
+    "created_at": "2026-11-18T06:33:45.668751Z",
+    "souls": 0
+  },
+  {
+    "id": 27,
+    "name": "Аки Фушигури",
+    "division": "death",
+    "position": "Истребитель",
+    "rank": "Midzunoe",
+    "steam_id": "STEAM_0:1:360266053",
+    "created_at": "2026-11-21T16:25:22.622071Z",
+    "souls": 0
+  },
+  {
+    "id": 28,
+    "name": "Ямогами Сика",
+    "division": "death",
+    "position": "Истребитель",
+    "rank": "Midzunoto",
+    "steam_id": "STEAM_0:1:793764082",
+    "created_at": "2026-11-26T18:15:53.171011Z",
+    "souls": 0
+  },
+  {
+    "id": 29,
+    "name": "Хатоку Гусато",
+    "division": "shinigami",
+    "position": "Цугуко",
+    "rank": "Tsuchinoe",
+    "steam_id": "STEAM_0:1:733932664",
+    "created_at": "2026-11-28T20:03:08.087253Z",
+    "souls": 0
+  },
+  {
+    "id": 33,
+    "name": "Рен Танака",
+    "division": "shinigami",
+    "position": "Истребитель",
+    "rank": "Kinoto",
+    "steam_id": "STEAM_0:0:712055414",
+    "created_at": "2026-12-17T13:24:11.526510Z",
+    "souls": 0
+  },
+  {
+    "id": 34,
+    "name": "Yatoro Arasaka",
+    "division": "shinigami",
+    "position": "Истребитель",
+    "rank": "Midzunoto",
+    "steam_id": "STEAM_0:0:453128186",
+    "created_at": "2026-12-17T13:27:58.734204Z",
+    "souls": 0
+  },
+  {
+    "id": 37,
+    "name": "Юто Сугавара",
+    "division": "shinigami",
+    "position": "Инструктор",
+    "rank": "Hinoto",
+    "steam_id": "STEAM_0:0:759765233",
+    "created_at": "2026-12-21T18:31:53.654568Z",
+    "souls": 0
+  },
+  {
+    "id": 39,
+    "name": "Senrima Gusato",
+    "division": "shinigami",
+    "position": "Цугуко",
+    "rank": "Midzunoto",
+    "steam_id": "STEAM_0:0:579634546",
+    "created_at": "2026-12-30T21:03:31.887646Z",
+    "souls": 0
+  }
+]
