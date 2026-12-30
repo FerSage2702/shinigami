@@ -1,0 +1,10 @@
+name = "shinigami-roster-api"
+main = "index.js"
+compatibility_date = "2026-12-31"
+
+[vars]
+REPO_OWNER = "FerSage2702"
+REPO_NAME = "shinigami"
+DATA_PATH = "data/members.json"
+# Укажи точный origin GitHub Pages, например https://fersage2702.github.io
+SITE_ORIGIN = "https://YOUR-GITHUB-PAGES-ORIGIN"
