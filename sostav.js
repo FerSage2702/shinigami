@@ -1,9 +1,13 @@
 
 /* URL проекта и публичный ключ Supabase */
-const SUPABASE_URL = 'https://rnppekauytrfgropgrlz.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_XR57YxPL_g-y3ULfV7qWLQ_O6ogHWnu';
+const SUPABASE_URL =
+  'https://aepzrnmngatmxizwbyst.supabase.co';
 
-const MANAGE_FUNCTION_URL = 'https://rnppekauytrfgropgrlz.supabase.co/functions/v1/manage-members';
+const SUPABASE_ANON_KEY =
+  'ТВОЙ_SB_PUBLISHABLE_KEY';
+
+const MANAGE_FUNCTION_URL =
+  `${SUPABASE_URL}/functions/v1/manage-members`;
 
 const POSITIONS = {
   shinigami: [
