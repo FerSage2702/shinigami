@@ -149,6 +149,9 @@ async function saveMembers(members, sha, env) {
   });
   if (!response.ok) {
     const details = await response.text();
+    if (response.status === 409 || response.status === 422) {
+      throw new Error("Файл состава одновременно изменился. Обновите страницу и повторите действие.");
+    }
     throw new Error(`GitHub write failed (${response.status}): ${details.slice(0, 250)}`);
   }
 }
