@@ -1,6 +1,6 @@
 name = "shinigami-roster-api"
 main = "index.js"
-compatibility_date = "2026-12-31"
+compatibility_date = "2026-12-30"
 
 [vars]
 REPO_OWNER = "FerSage2702"
