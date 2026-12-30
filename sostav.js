@@ -6,6 +6,7 @@ const SUPABASE_URL =
 const SUPABASE_ANON_KEY =
   'sb_publishable_eTueq3Fbc7pSAO_uRGRDaQ_bmWQvvUZ';
 
+
 const MANAGE_FUNCTION_URL =
   `${SUPABASE_URL}/functions/v1/manage-members`;
 
