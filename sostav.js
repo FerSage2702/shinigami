@@ -1,5 +1,5 @@
 /* API состава. URL Worker задаётся после его развёртывания. */
-const ROSTER_API_URL = 'https://YOUR-WORKER.workers.dev';
+const ROSTER_API_URL = 'https://shinigami-roster-api.kostini125.workers.dev';
 
 const POSITIONS = {
   shinigami: ['Хашира', 'Цугуко', 'Инструктор', 'Истребитель', 'Ученик'],
